@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sabrosito Marino — Menú y Carta</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="aae5208d6002b108===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'accent': '#D94E34',
+                        'light-primary': '#00434B',
+                        'light-on-primary': '#FFFFFF',
+                        'light-primary-container': '#0F5C66',
+                        'light-on-primary-container': '#91D2DD',
+                        'light-secondary': '#AF3019',
+                        'light-on-secondary': '#FFFFFF',
+                        'light-secondary-container': '#FE694C',
+                        'light-on-secondary-container': '#650B00',
+                        'light-tertiary': '#5D310D',
+                        'light-on-tertiary': '#FFFFFF',
+                        'light-tertiary-container': '#794822',
+                        'light-on-tertiary-container': '#FDB98A',
+                        'light-error': '#BA1A1A',
+                        'light-on-error': '#FFFFFF',
+                        'light-error-container': '#FFDAD6',
+                        'light-on-error-container': '#93000A',
+                        'light-background': '#FBF9F5',
+                        'light-on-background': '#1B1C1A',
+                        'light-surface': '#FBF9F5',
+                        'light-surface-dim': '#DBDAD6',
+                        'light-surface-bright': '#FBF9F5',
+                        'light-surface-container-lowest': '#FFFFFF',
+                        'light-surface-container-low': '#F5F3EF',
+                        'light-surface-container': '#EFEEEA',
+                        'light-surface-container-high': '#EAE8E4',
+                        'light-surface-container-highest': '#E4E2DE',
+                        'light-on-surface': '#1B1C1A',
+                        'light-surface-variant': '#DBE4E6',
+                        'light-on-surface-variant': '#3F484A',
+                        'light-outline': '#6F797A',
+                        'light-outline-variant': '#BFC8CA',
+                        'light-inverse-surface': '#30312E',
+                        'light-inverse-on-surface': '#F2F0ED',
+                        'light-inverse-primary': '#90D1DC',
+                        'light-shadow': '#000000',
+                        'light-scrim': '#000000',
+                        'dark-primary': '#90D1DC',
+                        'dark-on-primary': '#00363D',
+                        'dark-primary-container': '#0F5C66',
+                        'dark-on-primary-container': '#91D2DD',
+                        'dark-secondary': '#FFB4A5',
+                        'dark-on-secondary': '#650B00',
+                        'dark-secondary-container': '#901904',
+                        'dark-on-secondary-container': '#FF9F8C',
+                        'dark-tertiary': '#FCB889',
+                        'dark-on-tertiary': '#4E2602',
+                        'dark-tertiary-container': '#794822',
+                        'dark-on-tertiary-container': '#FDB98A',
+                        'dark-error': '#FFB4AB',
+                        'dark-on-error': '#690005',
+                        'dark-error-container': '#93000A',
+                        'dark-on-error-container': '#FFDAD6',
+                        'dark-background': '#131412',
+                        'dark-on-background': '#E4E2DE',
+                        'dark-surface': '#131412',
+                        'dark-surface-dim': '#131412',
+                        'dark-surface-bright': '#393937',
+                        'dark-surface-container-lowest': '#0E0E0D',
+                        'dark-surface-container-low': '#1B1C1A',
+                        'dark-surface-container': '#1F201E',
+                        'dark-surface-container-high': '#2A2A28',
+                        'dark-surface-container-highest': '#343533',
+                        'dark-on-surface': '#E4E2DE',
+                        'dark-surface-variant': '#3F484A',
+                        'dark-on-surface-variant': '#BFC8CA',
+                        'dark-outline': '#899294',
+                        'dark-outline-variant': '#3F484A',
+                        'dark-inverse-surface': '#E4E2DE',
+                        'dark-inverse-on-surface': '#30312E',
+                        'dark-inverse-primary': '#216771',
+                        'dark-shadow': '#000000',
+                        'dark-scrim': '#000000',
+                    },
+                    borderRadius: {
+                        'sm': '8px',
+                        'DEFAULT': '12px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '24px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '16px',
+                        'gutter-lg': '24px',
+                        'gutter-xl': '32px',
+                        'section': '64px',
+                        'page-margin': '32px',
+                    },
+                    fontFamily: {
+                        'display': ['"Playfair Display"', 'sans-serif'],
+                        'headline': ['"Playfair Display"', 'sans-serif'],
+                        'title': ['"Instrument Sans"', 'sans-serif'],
+                        'body': ['"Instrument Sans"', 'sans-serif'],
+                        'label': ['"Instrument Sans"', 'sans-serif'],
+                        'mono': ['"Spline Sans Mono"', 'monospace'],
+                    },
+                    fontSize: {
+                        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '700' }],
+                        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+                        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+                        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+                        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+                        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+                        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+                        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+                        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+                        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+                        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+                        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+                    },
+                    transitionDuration: {
+                        'state-change': '150ms',
+                        'surface-enter': '250ms',
+                        'surface-exit': '150ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                        'surface-exit': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'ease-out',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased"
+    data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header (Shell Parity with Inicio) -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+        <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-lg">
+            <a href="../el-sabrosito-marino/ElSabrositoMarino.html" class="flex items-center gap-gutter-md min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLe2WPbs6fo3RlK2lO2p7os_nYbwhbiGfA3tC9ZAGM2e8EK99ecEiNW-fdWFHEYnLhcQgY5ccpLo0FPZAV48_X-keUg3L8g86jehlDVFG6opLOeBZqlI8v_3sBFajmG2l6UPp561GSlsbBsMs4105nLbSzTs32vZoOGZz1bE_SuKRwtCwQLtj9P2tpxRnHCojO6Wjmzj0fri0cxkZv33Ahn8w7MwfgkAZuhLkbqVF9kZqk8kvMhRT3jgk"
+                    alt="Logo de Restaurante y Marisquería El Sabrosito Marino"
+                    class="w-12 h-12 rounded-full object-cover border border-light-outline-variant/70 shrink-0"
+                    data-stitch-original-src="a4776608c3911356===../../uploads/901784954_1143059508136335_3176756841340-d26929.jpg">
+                <div class="flex flex-col">
+                    <span class="font-headline text-title-lg text-light-on-surface leading-tight"
+                        data-design-text-token="title-lg">El Sabrosito Marino</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant"
+                        data-design-text-token="body-sm">Marisquería &amp; Criolla · Chiclayo</span>
+                </div>
+            </a>
+
+            <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+                <a href="../el-sabrosito-marino/ElSabrositoMarino.html#especialidades"
+                    class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Especialidades</a>
+                <a href="#carta-completa" aria-current="page"
+                    class="font-label text-label-lg text-light-primary underline underline-offset-4">La Carta</a>
+                <a href="../el-sabrosito-marino/ElSabrositoMarino.html#ambiente"
+                    class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Ambiente
+                    y Servicios</a>
+                <a href="../el-sabrosito-marino/ElSabrositoMarino.html#ubicacion"
+                    class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Ubicación</a>
+            </nav>
+
+            <div class="flex items-center gap-gutter-sm shrink-0">
+                <!-- COMPONENT: button-with-icon -->
+                <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
+                    data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon"
+                    class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-secondary text-light-on-secondary shadow-sm hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Pedir por WhatsApp</span>
+                </a>
+
+                <!-- COMPONENT: button-primary -->
+                <a href="../el-sabrosito-marino/ElSabrositoMarino.html#reservar" data-component-id="button-primary"
+                    data-component-type="button" data-component-variant="primary"
+                    class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Reservar mesa</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="carta-completa">
+
+        <!-- Page Intro & Category Filter Bar -->
+        <section class="bg-light-surface-container-low border-b border-light-outline-variant/50 py-gutter-xl">
+            <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+                    <div class="flex flex-col gap-gutter-sm max-w-2xl">
+                        <div class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant">
+                            <a href="../el-sabrosito-marino/ElSabrositoMarino.html"
+                                class="font-label text-label-md hover:text-light-primary">Inicio</a>
+                            <span class="font-label text-label-md">/</span>
+                            <span class="font-label text-label-md text-light-primary"
+                                data-design-text-token="label-md">Menú y Carta</span>
+                        </div>
+                        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance"
+                            data-design-text-token="display-lg">
+                            Carta marina, criolla y bar
+                        </h1>
+                        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty"
+                            data-design-text-token="body-lg">
+                            Platos preparados al momento en nuestra cocina de Av. la Agricultura. Consumo promedio
+                            estimado de <span class="font-semibold text-light-on-surface tabular-nums">S/ 40 a S/
+                                120</span> por persona.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                        <span data-component-id="chip-with-icon" data-component-type="chip"
+                            data-component-variant="with-icon"
+                            class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60">
+                            <span class="material-symbols-outlined text-[16px] text-light-primary"
+                                aria-hidden="true">schedule</span>
+                            <span class="font-label text-label-md tabular-nums"
+                                data-design-text-token="label-md">Lun–Dom 9:30 a. m. – 5:30 p. m.</span>
+                        </span>
+                        <span data-component-id="chip-with-icon" data-component-type="chip"
+                            data-component-variant="with-icon"
+                            class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60">
+                            <span class="material-symbols-outlined text-[16px] text-light-primary"
+                                aria-hidden="true">credit_card</span>
+                            <span class="font-label text-label-md" data-design-text-token="label-md">Tarjetas y pagos
+                                NFC</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category Filter Tabs -->
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
+                    <!-- COMPONENT: tabs-horizontal -->
+                    <div role="tablist" aria-label="Filtrar categorías de la carta"
+                        class="inline-flex flex-wrap items-center gap-gutter-sm p-1.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50">
+                        <button role="tab" type="button" data-category="all" aria-selected="true"
+                            class="filter-tab px-gutter-md py-2 rounded-md bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Toda la
+                                carta</span>
+                        </button>
+                        <button role="tab" type="button" data-category="ceviches" aria-selected="false"
+                            class="filter-tab px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Ceviches y
+                                Entradas</span>
+                        </button>
+                        <button role="tab" type="button" data-category="duos-trios" aria-selected="false"
+                            class="filter-tab px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Dúos y Tríos</span>
+                        </button>
+                        <button role="tab" type="button" data-category="sopas-criollos" aria-selected="false"
+                            class="filter-tab px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Sopas y
+                                Criollos</span>
+                        </button>
+                        <button role="tab" type="button" data-category="arroces" aria-selected="false"
+                            class="filter-tab px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Arroces</span>
+                        </button>
+                        <button role="tab" type="button" data-category="frituras" aria-selected="false"
+                            class="filter-tab px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Frituras</span>
+                        </button>
+                    </div>
+
+                    <button type="button" id="toggle-favorites" aria-pressed="false" data-component-id="chip-action"
+                        data-component-type="chip" data-component-variant="filter"
+                        class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change ease-state-change">
+                        <span class="material-symbols-outlined text-[16px] text-light-secondary"
+                            style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        <span class="font-label text-label-md" data-design-text-token="label-md">Solo favoritos de la
+                            casa</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Sections -->
+        <div class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-section">
+
+            <!-- 1. Ceviches y Entradas -->
+            <section class="menu-section flex flex-col gap-gutter-lg" data-section="ceviches">
+                <div
+                    class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center pb-gutter-md border-b border-light-outline-variant/60">
+                    <div class="lg:col-span-8 flex flex-col gap-gutter-xs">
+                        <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface"
+                            data-design-text-token="display-md">
+                            Ceviches y Entradas
+                        </h2>
+                        <p class="font-body text-body-md text-light-on-surface-variant"
+                            data-design-text-token="body-md">
+                            Precios en presentación Personal, Mediano y Familiar. Acompañamientos clásicos y entradas de
+                            la casa.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-4 grid grid-cols-2 gap-gutter-sm">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJhVWXeKhG1IVSDVnNHe07rTb2dTXixOUTWcUY51g5p9jjpRd654CO9P6tHrgdESecepIdCSpt1kvSrXNxHMnj41KnVqtvuvi8OAFDbu_NXhjV2hikGEdhmJSbftdTCEVV3nvkA_zlD0h6u1I6jg_w_RmT3G8usHTROe6rcswl4514B1DudPLZ2ygxs7DuNOXIGTOUPoBXijO_5V-DG-9T1SFjHLnTmmBdHthQbKPVstMhB9P8"
+                            alt="Ceviche mixto norteño" class="w-full aspect-[4/3] object-cover rounded-md shadow-sm"
+                            data-stitch-original-src="cf5e435a3c34d1a8===../../images/hero_ceviche.jpg">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBHJx9fRuxGqyGVD5VuG6DOaf17WednSit3i79G8sJK1XxDp0HP4Dg509RjiIWR9WGMzwoqWISzubHocVWtTG0OpWxDQ5OyC44_zS3THkv9iJSz_Z1Gu9Py5WzZTHuxYJsV3YWqgiXyXUgZCk4yZQTw1if-6dpqceX7u58v_lHMh6hC6tbAWho1Io8x1Ucqx_fbyRr1B-Km2sok5OtEJPR1tuTXjrhlgWte9s67hPdptc92THOpJWcL0c"
+                            alt="Tortas de choclo doradas al momento"
+                            class="w-full aspect-[4/3] object-cover rounded-md shadow-sm"
+                            data-stitch-original-src="6e3c475cb1b85dfa===../../images/tortitas_choclo.jpg">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Ceviche Mixto</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Ceviche Cremoso</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 30 · Mediano S/ 45 · Familiar S/ 60–80</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30 / 45 / 60–80</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Tiradito</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Ceviche de Toyo</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Ceviche Toyo / Chinguirito</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chinguirito</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chancadito de Cangrejo</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Copa de Leche Tigre</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Concentrado frío de ceviche en copa.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 15</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Tortas de Choclo (2 und.)</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Doradas al momento con salsa criolla de la casa.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 5</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Papa a la Huancaína (1 und.)</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Porción individual con crema huancaína.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 5</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Huancaína Cevichada</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Papa a la huancaína coronada con ceviche fresco.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 15</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 2. Dúos y Tríos al Estilo Sabrosito -->
+            <section class="menu-section flex flex-col gap-gutter-lg" data-section="duos-trios">
+                <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant/60">
+                    <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface"
+                        data-design-text-token="display-md">
+                        Dúos y Tríos al Estilo Sabrosito
+                    </h2>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                        Combinaciones armadas para compartir: todos los Dúos Marinos a S/ 50.00 y todos los Tríos
+                        Marinos a S/ 60.00.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+                    <!-- Dúos -->
+                    <div class="flex flex-col gap-gutter-md">
+                        <div
+                            class="flex items-center justify-between pb-gutter-xs border-b border-light-outline-variant/40">
+                            <h3 class="font-headline text-headline-md text-light-on-surface"
+                                data-design-text-token="headline-md">Dúo Marino al Estilo Sabrosito</h3>
+                            <span class="font-mono text-mono-md text-light-primary tabular-nums"
+                                data-design-text-token="mono-md">S/ 50.00</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 gap-gutter-sm">
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="true">
+                                <div class="flex flex-col gap-1">
+                                    <div class="flex items-center gap-gutter-sm">
+                                        <h4 class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Dúo 1</h4>
+                                        <span
+                                            class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                            data-design-text-token="label-md">Favorito</span>
+                                    </div>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Ceviche Toyo + Arroz con Mariscos + Papa a la
+                                        Huancaína.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 50.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Dúo 2</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Ceviche Toyo + Ceviche Cremoso + Papa a la
+                                        Huancaína.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 50.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Dúo 3</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Arroz con Langostinos + Arroz con Mariscos +
+                                        Papa a la Huancaína.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 50.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Dúo 4</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Ceviche Toyo + Chicharrón de Pescado + Papa a
+                                        la Huancaína.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 50.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Dúo 5</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Chicharrón de Pescado + Chicharrón de Pollo +
+                                        Papa a la Huancaína.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 50.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Dúo 6</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Carne Seca + Costillas + Papa a la Huancaína.
+                                    </p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 50.00</span>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Tríos -->
+                    <div class="flex flex-col gap-gutter-md">
+                        <div
+                            class="flex items-center justify-between pb-gutter-xs border-b border-light-outline-variant/40">
+                            <h3 class="font-headline text-headline-md text-light-on-surface"
+                                data-design-text-token="headline-md">Trío Marino al Estilo Sabrosito</h3>
+                            <span class="font-mono text-mono-md text-light-primary tabular-nums"
+                                data-design-text-token="mono-md">S/ 60.00</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 gap-gutter-sm">
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="true">
+                                <div class="flex flex-col gap-1">
+                                    <div class="flex items-center gap-gutter-sm">
+                                        <h4 class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Trío 1</h4>
+                                        <span
+                                            class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                            data-design-text-token="label-md">Favorito</span>
+                                    </div>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Ceviche Toyo / Langostino + Ceviche Toyo +
+                                        Ceviche Cremoso.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 60.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="true">
+                                <div class="flex flex-col gap-1">
+                                    <div class="flex items-center gap-gutter-sm">
+                                        <h4 class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Trío 2</h4>
+                                        <span
+                                            class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                            data-design-text-token="label-md">Favorito</span>
+                                    </div>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Ceviche de Toyo + Arroz con Mariscos +
+                                        Chicharrón de Pescado.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 60.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Trío 3</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Arroz con Langostinos + Arroz con Mariscos +
+                                        Chaufa de Mariscos.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 60.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Trío 4</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Carne Seca + Costillas + Pellejo.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 60.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Trío 5</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Chicharrón de Pescado + Chicharrón de Pollo +
+                                        Chicharrón de Langostino.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 60.00</span>
+                            </article>
+
+                            <article
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                data-favorite="false">
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Trío 6</h4>
+                                    <p class="font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Chicharrón de Pescado + Tortilla de Raya +
+                                        Ceviche de Toyo.</p>
+                                </div>
+                                <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                                    data-design-text-token="mono-md">S/ 60.00</span>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Sopas, Sudados y Platos Criollos -->
+            <section class="menu-section flex flex-col gap-gutter-lg" data-section="sopas-criollos">
+                <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant/60">
+                    <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface"
+                        data-design-text-token="display-md">
+                        Sopas, Sudados y Platos Criollos
+                    </h2>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                        Clásicos norteños y sopas calientes preparadas al momento. Consultar el pescado disponible del
+                        día para sopas, sudados y parihuelas.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Cabrito a la Norteña</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Plato criollo tradicional chiclayano.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Arroz con Pato</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Receta norteña de la casa.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chilcano de Pescado - Mixto</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 40 · Mediano S/ 60 · Familiar S/ 80
+                                (Consultar el pescado)</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 40 / 60 / 80</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chupes de Pescado - Mixto</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 40 · Mediano S/ 60 · Familiar S/ 80
+                                (Consultar el pescado)</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 40 / 60 / 80</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Sudados al Estilo Sabrosito</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 40 · Mediano S/ 60 · Familiar S/ 80
+                                (Consultar el pescado)</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 40 / 60 / 80</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Parihuelas al Estilo Sabrosito</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 40 · Mediano S/ 60 · Familiar S/ 80
+                                (Consultar el pescado)</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 40 / 60 / 80</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 4. Arroces al Estilo Sabrosito -->
+            <section class="menu-section flex flex-col gap-gutter-lg" data-section="arroces">
+                <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant/60">
+                    <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface"
+                        data-design-text-token="display-md">
+                        Arroces al Estilo Sabrosito
+                    </h2>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                        Salteados al wok en presentación Personal, Mediano y Familiar.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Arroz con Mariscos</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Arroz con Langostinos</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chaufa de Mariscos</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 5. Frituras y Plancha -->
+            <section class="menu-section flex flex-col gap-gutter-lg" data-section="frituras">
+                <div
+                    class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center pb-gutter-md border-b border-light-outline-variant/60">
+                    <div class="lg:col-span-9 flex flex-col gap-gutter-xs">
+                        <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface"
+                            data-design-text-token="display-md">
+                            Frituras y Platos a la Plancha
+                        </h2>
+                        <p class="font-body text-body-md text-light-on-surface-variant"
+                            data-design-text-token="body-md">
+                            Chicharrones, jaleas, tortillas de raya y opciones a la plancha o apanadas en presentación
+                            Personal, Mediano y Familiar.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-3">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEVExi0Q2q0ICeGHFPjZ7q1FE0tP7Nlx6YIjsrnDryC74CsszTMGBsdUZGJBfmtLEW3x7WLkjwnPEP63waqhbr8Jltv379oCoJLZY85MsKi3okas7BntIOlN0RKm6PRFtCm6wR0ShuwriFbAOpucB0UJ_5EJHWiMqzzGkaUPUNxaHFC10zdIEvnHygQ503kj_8qKVqzfp9RlbMV2M21-prtzF0rs1VQCihOLnPUg1g5lyrpnsEJO2dVw"
+                            alt="Jalea mixta de mariscos" class="w-full aspect-[4/3] object-cover rounded-md shadow-sm"
+                            data-stitch-original-src="4918e669089eac77===../../images/jalea_mariscos.jpg">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Jalea Mixta</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 45 · Mediano S/ 60 · Familiar S/ 70–80</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 45 / 60 / 70–80</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Jalea de Pescado</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 45 · Mediano S/ 60 · Familiar S/ 70–80</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 45 / 60 / 70–80</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Chicharrón Mixto</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 30 · Mediano S/ 50 · Familiar S/ 70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30 / 50 / 70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chicharrón de Langostinos</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 30 · Mediano S/ 50 · Familiar S/ 70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30 / 50 / 70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chicharrón de Pescado</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Chicharrón de Pollo</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Carne Seca</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Costillas de Cerdo</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 30 · Mediano S/ 50 · Familiar S/ 70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30 / 50 / 70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Pellejito</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Pellejo con Carne Seca</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Pescado Frito</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 30 · Mediano S/ 50 · Familiar S/ 70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30 / 50 / 70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Tortilla de Langoraya</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 30 · Mediano S/ 50 · Familiar S/ 70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 30 / 50 / 70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Tortilla de Raya</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Personal S/ 25 · Mediano S/ 35 · Familiar S/ 50–70</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25 / 35 / 50–70</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Pescado a la Plancha</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Porción personal.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Pollo a la Plancha</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Porción personal.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Pollo o Pescado Apanado</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Porción personal.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 25</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Bottom Order / Reserve CTA Banner -->
+            <section
+                class="bg-light-primary text-light-on-primary rounded-xl p-gutter-xl shadow-md flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs max-w-2xl">
+                    <h2 class="font-headline text-headline-lg text-light-on-primary"
+                        data-design-text-token="headline-lg">
+                        ¿Listo para pedir o reservar tu mesa?
+                    </h2>
+                    <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+                        Atendemos consumo en local (interior y aire libre), para llevar, delivery sin contacto y recojo
+                        desde el vehículo en Av. Agricultura 709, UPIS María Parado de Bellido, JLO - Chiclayo.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+                    <!-- COMPONENT: button-with-icon -->
+                    <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
+                        data-component-id="button-with-icon" data-component-type="button"
+                        data-component-variant="with-icon"
+                        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-secondary text-light-on-secondary shadow-sm hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                        <span class="font-label text-label-lg" data-design-text-token="label-lg">Pedir por WhatsApp (932
+                            689 212)</span>
+                    </a>
+
+                    <!-- COMPONENT: button-secondary -->
+                    <a href="../el-sabrosito-marino/ElSabrositoMarino.html#reservar"
+                        data-component-id="button-secondary" data-component-type="button"
+                        data-component-variant="secondary"
+                        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-surface transition-colors duration-state-change ease-state-change">
+                        <span class="font-label text-label-lg" data-design-text-token="label-lg">Reservar mesa</span>
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer (Shell Parity with Inicio) -->
+    <footer class="bg-light-surface border-t border-light-outline-variant/60 py-gutter-xl">
+        <div
+            class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLe2WPbs6fo3RlK2lO2p7os_nYbwhbiGfA3tC9ZAGM2e8EK99ecEiNW-fdWFHEYnLhcQgY5ccpLo0FPZAV48_X-keUg3L8g86jehlDVFG6opLOeBZqlI8v_3sBFajmG2l6UPp561GSlsbBsMs4105nLbSzTs32vZoOGZz1bE_SuKRwtCwQLtj9P2tpxRnHCojO6Wjmzj0fri0cxkZv33Ahn8w7MwfgkAZuhLkbqVF9kZqk8kvMhRT3jgk"
+                    alt="Logo El Sabrosito Marino"
+                    class="w-9 h-9 rounded-full object-cover border border-light-outline-variant/60"
+                    data-stitch-original-src="a4776608c3911356===../../uploads/901784954_1143059508136335_3176756841340-d26929.jpg">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Restaurante &amp; Marisquería El Sabrosito Marino · Av. Agricultura 709, UPIS María Parado de
+                    Bellido, JLO - Chiclayo
+                </span>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums"
+                data-design-text-token="body-sm">
+                Lun–Dom 9:30 a. m. – 5:30 p. m. · Tel. 074 258184 · WhatsApp 932 689 212
+            </span>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
+            const sections = Array.from(document.querySelectorAll('.menu-section'));
+            const favToggle = document.getElementById('toggle-favorites');
+            const dishItems = Array.from(document.querySelectorAll('.dish-item'));
+
+            let activeCategory = 'all';
+            let onlyFavorites = false;
+
+            function applyFilters() {
+                sections.forEach((sec) => {
+                    const cat = sec.getAttribute('data-section');
+                    const matchesCat = activeCategory === 'all' || cat === activeCategory;
+                    if (!matchesCat) {
+                        sec.setAttribute('hidden', '');
+                    } else {
+                        sec.removeAttribute('hidden');
+                    }
+                });
+
+                dishItems.forEach((item) => {
+                    const isFav = item.getAttribute('data-favorite') === 'true';
+                    if (onlyFavorites && !isFav) {
+                        item.setAttribute('hidden', '');
+                    } else {
+                        item.removeAttribute('hidden');
+                    }
+                });
+            }
+
+            filterTabs.forEach((tab) => {
+                tab.addEventListener('click', () => {
+                    activeCategory = tab.getAttribute('data-category');
+                    filterTabs.forEach((t) => {
+                        const selected = t === tab;
+                        t.setAttribute('aria-selected', selected ? 'true' : 'false');
+                        if (selected) {
+                            t.classList.add('bg-light-primary', 'text-light-on-primary', 'shadow-sm');
+                            t.classList.remove('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container-low');
+                        } else {
+                            t.classList.remove('bg-light-primary', 'text-light-on-primary', 'shadow-sm');
+                            t.classList.add('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container-low');
+                        }
+                    });
+                    applyFilters();
+                });
+            });
+
+            if (favToggle) {
+                favToggle.addEventListener('click', () => {
+                    onlyFavorites = !onlyFavorites;
+                    favToggle.setAttribute('aria-pressed', onlyFavorites ? 'true' : 'false');
+                    if (onlyFavorites) {
+                        favToggle.classList.add('bg-light-secondary', 'text-light-on-secondary', 'border-light-secondary');
+                        favToggle.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+                    } else {
+                        favToggle.classList.remove('bg-light-secondary', 'text-light-on-secondary', 'border-light-secondary');
+                        favToggle.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+                    }
+                    applyFilters();
+                });
+            }
+        })();
+    </script>
+
+
+</body>
+
+</html>
