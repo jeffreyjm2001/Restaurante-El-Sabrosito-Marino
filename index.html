@@ -182,17 +182,17 @@
 
   <!-- Header -->
   <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
-    <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-lg">
-      <a href="#inicio" class="flex items-center gap-gutter-md min-w-0">
+    <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-sm md:gap-gutter-lg">
+      <a href="#inicio" class="flex items-center gap-gutter-sm sm:gap-gutter-md min-w-0">
         <img
           src="https://lh3.googleusercontent.com/aida/ALJJyrCLe2WPbs6fo3RlK2lO2p7os_nYbwhbiGfA3tC9ZAGM2e8EK99ecEiNW-fdWFHEYnLhcQgY5ccpLo0FPZAV48_X-keUg3L8g86jehlDVFG6opLOeBZqlI8v_3sBFajmG2l6UPp561GSlsbBsMs4105nLbSzTs32vZoOGZz1bE_SuKRwtCwQLtj9P2tpxRnHCojO6Wjmzj0fri0cxkZv33Ahn8w7MwfgkAZuhLkbqVF9kZqk8kvMhRT3jgk"
           alt="Logo de Restaurante y Marisquería El Sabrosito Marino"
-          class="w-12 h-12 rounded-full object-cover border border-light-outline-variant/70 shrink-0"
+          class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border border-light-outline-variant/70 shrink-0"
           data-stitch-original-src="a4776608c3911356===../../uploads/901784954_1143059508136335_3176756841340-d26929.jpg">
-        <div class="flex flex-col">
-          <span class="font-headline text-title-lg text-light-on-surface leading-tight"
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-title-lg text-light-on-surface leading-tight truncate"
             data-design-text-token="title-lg">El Sabrosito Marino</span>
-          <span class="font-body text-body-sm text-light-on-surface-variant"
+          <span class="font-body text-body-sm text-light-on-surface-variant truncate"
             data-design-text-token="body-sm">Marisquería &amp; Criolla · Chiclayo</span>
         </div>
       </a>
@@ -210,7 +210,7 @@
           class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Ubicación</a>
       </nav>
 
-      <div class="flex items-center gap-gutter-sm shrink-0">
+      <div class="hidden md:flex items-center gap-gutter-sm shrink-0">
         <!-- COMPONENT: button-with-icon -->
         <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
           data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon"
@@ -226,6 +226,47 @@
           <span class="font-label text-label-lg" data-design-text-token="label-lg">Reservar mesa</span>
         </a>
       </div>
+
+      <!-- Mobile Actions -->
+      <div class="flex md:hidden items-center gap-2 shrink-0">
+        <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp"
+          class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-secondary text-light-on-secondary shadow-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+          <span class="font-label text-label-md">Pedir</span>
+        </a>
+        <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu-drawer"
+          aria-label="Abrir menú de navegación"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu-drawer" hidden
+      class="md:hidden border-t border-light-outline-variant/50 bg-light-surface px-page-margin py-gutter-md">
+      <nav aria-label="Navegación móvil" class="flex flex-col gap-gutter-sm">
+        <a href="#especialidades"
+          class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface hover:text-light-primary border-b border-light-outline-variant/30">Especialidades</a>
+        <a href="#carta"
+          class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface hover:text-light-primary border-b border-light-outline-variant/30">La
+          Carta</a>
+        <a href="#ambiente"
+          class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface hover:text-light-primary border-b border-light-outline-variant/30">Ambiente
+          y Servicios</a>
+        <a href="#ubicacion"
+          class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface hover:text-light-primary border-b border-light-outline-variant/30">Ubicación</a>
+        <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+          <a href="#reservar"
+            class="mobile-nav-link inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Reservar
+            mesa</a>
+          <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-secondary text-light-on-secondary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span>Pedir por WhatsApp</span>
+          </a>
+        </div>
+      </nav>
     </div>
   </header>
 
@@ -349,7 +390,7 @@
               Preparadas al momento con pesca fresca del día y el toque norteño que nuestros comensales recomiendan.
             </p>
           </div>
-          <a href="ElSabrositoMarinoMenu.html"
+          <a href="../el-sabrosito-marino-menu/ElSabrositoMarinoMenu.html"
             class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
             <span>Ver carta completa</span>
             <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
@@ -413,9 +454,9 @@
           <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
             class="bg-light-surface-container-lowest rounded-lg overflow-hidden shadow-md border border-light-outline-variant/40 flex flex-col h-full">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrAEVExi0Q2q0ICeGHFPjZ7q1FE0tP7Nlx6YIjsrnDryC74CsszTMGBsdUZGJBfmtLEW3x7WLkjwnPEP63waqhbr8Jltv379oCoJLZY85MsKi3okas7BntIOlN0RKm6PRFtCm6wR0ShuwriFbAOpucB0UJ_5EJHWiMqzzGkaUPUNxaHFC10zdIEvnHygQ503kj_8qKVqzfp9RlbMV2M21-prtzF0rs1VQCihOLnPUg1g5lyrpnsEJO2dVw"
+              src="https://lh3.googleusercontent.com/aida/ALJJyrCaHlqYZDw30j33kyvR7lVlHm9wwnEoDMTK7epHemLt4yNpoqFUf06_jsRVdsENhIIdJBTuEB42gDI7Ih78_BTqfPIhW9WEOr1Fkz8m0kwmD2qFw4DRZAPENTs4dREDQ7n0S53Fm-eK-8f-dWl1agIiCTPQk8V55A5I0GdRzM9q9ekgviI3qLkM7V2J85nGH0_LNdkNPcKfzDMBF-Ai7KTVn2TT3s-hC6cvZdH7R-mlHVgrGlGwBsMtpQ"
               alt="Jalea Mixta y Dúos Marinos" class="w-full aspect-[4/3] object-cover"
-              data-stitch-original-src="4918e669089eac77===../../images/jalea_mariscos.jpg">
+              data-stitch-original-src="b6143992ba5840e5===../../images/jalea_mariscos.jpg">
             <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
               <div class="flex flex-col gap-gutter-sm">
                 <header class="flex items-baseline justify-between gap-gutter-sm">
@@ -451,7 +492,7 @@
             Marinos (S/ 60).
           </p>
         </div>
-        <a href="ElSabrositoMarinoMenu.html"
+        <a href="../el-sabrosito-marino-menu/ElSabrositoMarinoMenu.html"
           class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
           <span>Ver todos los tamaños y precios</span>
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
@@ -720,15 +761,15 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrDM9IWFiljfBo50ykIM6R8E3iphKWnZyPTbPQhfU8K5VSm6E3cU4V4Oas2Q473w7m72WjfhzsUSZ85j_WsGr_PG5JYQzMIKaREVJXScCY8DGWCL-5eXysG051P18CUlDv694cF3ToKDOwBRmnNaJTtRtF-RLdsz8LtxgXgvSAKWaVpbhr5XUvmMhhEWlEoIyLPG-lIyzhMdhIHvmTtL8EI6JCYCXetD0uutJ21A0EsYJ-MCjHnWF29T"
+              src="https://lh3.googleusercontent.com/aida/ALJJyrCdV09F0kENYYzmYh076rzKWKc5ru_v7R-moy301HEI_kysgb8NbeToBwTvl_z6xRIFDAuT-mMio4qUnunyr1xNGCO6YRy9HQYLyMmcGoolyZBcm10TEBkE7iaRN_49N3V-BNfyLW14nZPlopS1kltnIrlRfjQOYy5-Q-adjSJOHC9EUEmNX8tUFyjxrn4K8YYGDtWE55uEYN15a8zl4H3_edXrbbbHyJ8dSHuPl2SURHk1vMe31Ha8"
               alt="Salón interior y terraza al aire libre de El Sabrosito Marino"
               class="sm:col-span-2 w-full aspect-[16/10] object-cover rounded-xl shadow-md"
-              data-stitch-original-src="74b2b455927c904a===../../images/salon_terraza.jpg">
+              data-stitch-original-src="9ccf0a2df21c6ed7===../../images/salon_terraza.jpg">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrDPeC0rEZlTFdIHjVllzAgIPsi9cP44paZHWg988GLwAdMw4csAugAix9U014aw_7S0m4iIg71NqWii43LXFzuqSghQr8mO81_XastM1-qkH9Ums4kxCMc6smv4ylTMcp1QWPZQ6JjtUZr0UHEHOLFgGTks1xTptWlO3699sTUC472EEKKfvEGFaUcNS-lb2qW2ZYei8dgiebrsb1RrLa6gaoRmhWeK9vyuedO8KC0dKgoxm6ze"
+              src="https://lh3.googleusercontent.com/aida/ALJJyrDARPls2LcoY7L1JuysuGiXDKql2EU-dVXLOfjnQ6lcwkVo5x819XZ4niUNQYj3PntCRUNjXO1ItaoD5hzspKoK3gsieSEhIx9dN_sx9Lp2o7rAOOD2zh_q1H-9Cy_xFa8kx28Gs0crVgnvmjax8QTb9fdzoUt4cybYZWHC3z0SsB9BnpBJRKIvjqxJ8PciATbT56wNJjMZk9iQPZJU6I4KaZaBzta01R_dEJMfpA8crSsRJpNa"
               alt="Barra propia y selección de cervezas heladas"
               class="w-full aspect-[4/3] object-cover rounded-lg shadow-sm"
-              data-stitch-original-src="097f48368f86ccf4===../../images/bar_cervezas.jpg">
+              data-stitch-original-src="61183a00474c7a0b===../../images/bar_cervezas.jpg">
             <div
               class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/50 flex flex-col justify-center gap-gutter-xs">
               <span class="material-symbols-outlined text-[28px] text-light-primary"
@@ -885,7 +926,7 @@
 
         <div
           class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 w-fit">
-          <span class="font-headline text-display-md text-light-primary tabular-nums"
+          <span class="font-headline text-display-md-mobile md:text-display-md text-light-primary tabular-nums"
             data-design-text-token="display-md">4.1</span>
           <div class="flex flex-col">
             <div class="flex items-center gap-0.5 text-light-secondary">
@@ -957,7 +998,7 @@
 
         <!-- Reservation Form Card -->
         <div
-          class="lg:col-span-7 bg-light-surface-container-lowest rounded-xl p-gutter-xl shadow-md border border-light-outline-variant/50 flex flex-col gap-gutter-lg">
+          class="lg:col-span-7 bg-light-surface-container-lowest rounded-xl p-gutter-lg sm:p-gutter-xl shadow-md border border-light-outline-variant/50 flex flex-col gap-gutter-lg">
           <div class="flex flex-col gap-gutter-xs">
             <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
               Reserva tu mesa o coordina tu pedido
@@ -1014,10 +1055,10 @@
               <!-- COMPONENT: button-primary -->
               <button type="submit" data-component-id="button-primary" data-component-type="button"
                 data-component-variant="primary"
-                class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
-                <span class="font-label text-label-lg" data-design-text-token="label-lg">Confirmar reserva por
-                  WhatsApp</span>
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-3 sm:px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Confirmar
+                  reserva por WhatsApp</span>
               </button>
 
               <a href="tel:+51932689212"
@@ -1186,6 +1227,27 @@
           const zone = document.getElementById('res-zone').value;
           feedbackText.textContent = `Solicitud lista para ${name || 'tu mesa'} (${guests}, ${time}, ${zone}). Escríbenos al 932 689 212 por WhatsApp para confirmar de inmediato.`;
           feedback.removeAttribute('hidden');
+        });
+      }
+
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const menuDrawer = document.getElementById('mobile-menu-drawer');
+      if (menuToggle && menuDrawer) {
+        menuToggle.addEventListener('click', () => {
+          const isOpen = !menuDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            menuDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          } else {
+            menuDrawer.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          }
+        });
+        menuDrawer.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            menuDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
         });
       }
     })();

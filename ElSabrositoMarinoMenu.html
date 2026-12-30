@@ -183,16 +183,19 @@
 
     <!-- Header (Shell Parity with Inicio) -->
     <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
-        <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-lg">
-            <a href="../el-sabrosito-marino/ElSabrositoMarino.html" class="flex items-center gap-gutter-md min-w-0">
+        <div
+            class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-sm md:gap-gutter-lg">
+            <a href="../el-sabrosito-marino/ElSabrositoMarino.html"
+                class="flex items-center gap-gutter-sm sm:gap-gutter-md min-w-0">
                 <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLe2WPbs6fo3RlK2lO2p7os_nYbwhbiGfA3tC9ZAGM2e8EK99ecEiNW-fdWFHEYnLhcQgY5ccpLo0FPZAV48_X-keUg3L8g86jehlDVFG6opLOeBZqlI8v_3sBFajmG2l6UPp561GSlsbBsMs4105nLbSzTs32vZoOGZz1bE_SuKRwtCwQLtj9P2tpxRnHCojO6Wjmzj0fri0cxkZv33Ahn8w7MwfgkAZuhLkbqVF9kZqk8kvMhRT3jgk"
                     alt="Logo de Restaurante y Marisquería El Sabrosito Marino"
-                    class="w-12 h-12 rounded-full object-cover border border-light-outline-variant/70 shrink-0"
+                    class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border border-light-outline-variant/70 shrink-0"
                     data-stitch-original-src="a4776608c3911356===../../uploads/901784954_1143059508136335_3176756841340-d26929.jpg">
-                <div class="flex flex-col">
-                    <span class="font-headline text-title-lg text-light-on-surface leading-tight"
+                <div class="flex flex-col min-w-0">
+                    <span
+                        class="font-headline text-title-md sm:text-title-lg text-light-on-surface leading-tight truncate"
                         data-design-text-token="title-lg">El Sabrosito Marino</span>
-                    <span class="font-body text-body-sm text-light-on-surface-variant"
+                    <span class="font-body text-body-sm text-light-on-surface-variant truncate"
                         data-design-text-token="body-sm">Marisquería &amp; Criolla · Chiclayo</span>
                 </div>
             </a>
@@ -209,7 +212,7 @@
                     class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Ubicación</a>
             </nav>
 
-            <div class="flex items-center gap-gutter-sm shrink-0">
+            <div class="hidden md:flex items-center gap-gutter-sm shrink-0">
                 <!-- COMPONENT: button-with-icon -->
                 <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
                     data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon"
@@ -225,6 +228,48 @@
                     <span class="font-label text-label-lg" data-design-text-token="label-lg">Reservar mesa</span>
                 </a>
             </div>
+
+            <!-- Mobile Actions -->
+            <div class="flex md:hidden items-center gap-2 shrink-0">
+                <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
+                    aria-label="Pedir por WhatsApp"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-secondary text-light-on-secondary shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                    <span class="font-label text-label-md">Pedir</span>
+                </a>
+                <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu-drawer"
+                    aria-label="Abrir menú de navegación"
+                    class="inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu-drawer" hidden
+            class="md:hidden border-t border-light-outline-variant/50 bg-light-surface px-page-margin py-gutter-md">
+            <nav aria-label="Navegación móvil" class="flex flex-col gap-gutter-sm">
+                <a href="../el-sabrosito-marino/ElSabrositoMarino.html#especialidades"
+                    class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface hover:text-light-primary border-b border-light-outline-variant/30">Especialidades</a>
+                <a href="#carta-completa" aria-current="page"
+                    class="mobile-nav-link py-2 font-label text-label-lg text-light-primary border-b border-light-outline-variant/30">La
+                    Carta</a>
+                <a href="../el-sabrosito-marino/ElSabrositoMarino.html#ambiente"
+                    class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface hover:text-light-primary border-b border-light-outline-variant/30">Ambiente
+                    y Servicios</a>
+                <a href="../el-sabrosito-marino/ElSabrositoMarino.html#ubicacion"
+                    class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface hover:text-light-primary border-b border-light-outline-variant/30">Ubicación</a>
+                <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+                    <a href="../el-sabrosito-marino/ElSabrositoMarino.html#reservar"
+                        class="mobile-nav-link inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Reservar
+                        mesa</a>
+                    <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-secondary text-light-on-secondary font-label text-label-lg">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                        <span>Pedir por WhatsApp</span>
+                    </a>
+                </div>
+            </nav>
         </div>
     </header>
 
@@ -306,6 +351,11 @@
                             class="filter-tab px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
                             <span class="font-label text-label-lg" data-design-text-token="label-lg">Frituras</span>
                         </button>
+                        <button role="tab" type="button" data-category="bebidas" aria-selected="false"
+                            class="filter-tab px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Bebidas y
+                                Barra</span>
+                        </button>
                     </div>
 
                     <button type="button" id="toggle-favorites" aria-pressed="false" data-component-id="chip-action"
@@ -342,16 +392,16 @@
                         <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJhVWXeKhG1IVSDVnNHe07rTb2dTXixOUTWcUY51g5p9jjpRd654CO9P6tHrgdESecepIdCSpt1kvSrXNxHMnj41KnVqtvuvi8OAFDbu_NXhjV2hikGEdhmJSbftdTCEVV3nvkA_zlD0h6u1I6jg_w_RmT3G8usHTROe6rcswl4514B1DudPLZ2ygxs7DuNOXIGTOUPoBXijO_5V-DG-9T1SFjHLnTmmBdHthQbKPVstMhB9P8"
                             alt="Ceviche mixto norteño" class="w-full aspect-[4/3] object-cover rounded-md shadow-sm"
                             data-stitch-original-src="cf5e435a3c34d1a8===../../images/hero_ceviche.jpg">
-                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBHJx9fRuxGqyGVD5VuG6DOaf17WednSit3i79G8sJK1XxDp0HP4Dg509RjiIWR9WGMzwoqWISzubHocVWtTG0OpWxDQ5OyC44_zS3THkv9iJSz_Z1Gu9Py5WzZTHuxYJsV3YWqgiXyXUgZCk4yZQTw1if-6dpqceX7u58v_lHMh6hC6tbAWho1Io8x1Ucqx_fbyRr1B-Km2sok5OtEJPR1tuTXjrhlgWte9s67hPdptc92THOpJWcL0c"
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2veE3rJ9xWA_ME8buQeG15uZKrnjXlzBzdNU5HfrRuJ0Khm5DeM4UPBjOpgCMaiWz1u3FjX0T7jX-ZSd0H4NKASmbUwJjzsQmAL0QF3bb2c3tnQU_n3UiS4mlximfJ3foVoNQMdPeqZL9348e6yvSuYTj4pLB5mggDnebNBOeu-1vWOWpJlL1RT6zEKRu5Pw9Gh3gC0UTq9qWNepZU26F9vIiLvjSvcd-qTslNtN2D7LWbJaGTYbtnqc"
                             alt="Tortas de choclo doradas al momento"
                             class="w-full aspect-[4/3] object-cover rounded-md shadow-sm"
-                            data-stitch-original-src="6e3c475cb1b85dfa===../../images/tortitas_choclo.jpg">
+                            data-stitch-original-src="f99d29a530911f20===../../images/tortitas_choclo.jpg">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -369,7 +419,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -387,7 +437,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -400,7 +450,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -413,7 +463,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -426,7 +476,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -439,7 +489,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -452,7 +502,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -470,7 +520,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -488,7 +538,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -501,7 +551,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -541,7 +591,7 @@
 
                         <div class="grid grid-cols-1 gap-gutter-sm">
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="true">
                                 <div class="flex flex-col gap-1">
                                     <div class="flex items-center gap-gutter-sm">
@@ -560,7 +610,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -574,7 +624,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -588,7 +638,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -602,7 +652,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -616,7 +666,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -643,7 +693,7 @@
 
                         <div class="grid grid-cols-1 gap-gutter-sm">
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="true">
                                 <div class="flex flex-col gap-1">
                                     <div class="flex items-center gap-gutter-sm">
@@ -662,7 +712,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="true">
                                 <div class="flex flex-col gap-1">
                                     <div class="flex items-center gap-gutter-sm">
@@ -681,7 +731,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -695,7 +745,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -708,7 +758,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -722,7 +772,7 @@
                             </article>
 
                             <article
-                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                                class="dish-item p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                                 data-favorite="false">
                                 <div class="flex flex-col gap-1">
                                     <h4 class="font-title text-title-md text-light-on-surface"
@@ -754,7 +804,7 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -772,7 +822,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -790,7 +840,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -804,7 +854,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -818,7 +868,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -832,7 +882,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -866,7 +916,7 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -884,7 +934,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -897,7 +947,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -927,15 +977,15 @@
                         </p>
                     </div>
                     <div class="lg:col-span-3">
-                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEVExi0Q2q0ICeGHFPjZ7q1FE0tP7Nlx6YIjsrnDryC74CsszTMGBsdUZGJBfmtLEW3x7WLkjwnPEP63waqhbr8Jltv379oCoJLZY85MsKi3okas7BntIOlN0RKm6PRFtCm6wR0ShuwriFbAOpucB0UJ_5EJHWiMqzzGkaUPUNxaHFC10zdIEvnHygQ503kj_8qKVqzfp9RlbMV2M21-prtzF0rs1VQCihOLnPUg1g5lyrpnsEJO2dVw"
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaHlqYZDw30j33kyvR7lVlHm9wwnEoDMTK7epHemLt4yNpoqFUf06_jsRVdsENhIIdJBTuEB42gDI7Ih78_BTqfPIhW9WEOr1Fkz8m0kwmD2qFw4DRZAPENTs4dREDQ7n0S53Fm-eK-8f-dWl1agIiCTPQk8V55A5I0GdRzM9q9ekgviI3qLkM7V2J85nGH0_LNdkNPcKfzDMBF-Ai7KTVn2TT3s-hC6cvZdH7R-mlHVgrGlGwBsMtpQ"
                             alt="Jalea mixta de mariscos" class="w-full aspect-[4/3] object-cover rounded-md shadow-sm"
-                            data-stitch-original-src="4918e669089eac77===../../images/jalea_mariscos.jpg">
+                            data-stitch-original-src="b6143992ba5840e5===../../images/jalea_mariscos.jpg">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -953,7 +1003,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -966,7 +1016,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="true">
                         <div class="flex flex-col gap-1.5">
                             <div class="flex flex-wrap items-center gap-gutter-sm">
@@ -984,7 +1034,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -997,7 +1047,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1010,7 +1060,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1023,7 +1073,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1036,7 +1086,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1049,7 +1099,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1062,7 +1112,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1075,7 +1125,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1088,7 +1138,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1101,7 +1151,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1114,7 +1164,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1127,7 +1177,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1140,7 +1190,7 @@
                     </article>
 
                     <article
-                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex justify-between items-start gap-gutter-md"
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
                         data-favorite="false">
                         <div class="flex flex-col gap-1.5">
                             <h3 class="font-title text-title-md text-light-on-surface"
@@ -1154,9 +1204,134 @@
                 </div>
             </section>
 
+            <!-- 6. Bebidas, Cervezas y Barra Propia -->
+            <section class="menu-section flex flex-col gap-gutter-lg" data-section="bebidas">
+                <div
+                    class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center pb-gutter-md border-b border-light-outline-variant/60">
+                    <div class="lg:col-span-9 flex flex-col gap-gutter-xs">
+                        <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface"
+                            data-design-text-token="display-md">
+                            Bebidas, Cervezas y Barra Propia
+                        </h2>
+                        <p class="font-body text-body-md text-light-on-surface-variant"
+                            data-design-text-token="body-md">
+                            Refrescos naturales en jarra o vaso, selección de cervezas bien heladas y coctelería clásica
+                            de nuestra barra (precios referenciales).
+                        </p>
+                    </div>
+                    <div class="lg:col-span-3">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDARPls2LcoY7L1JuysuGiXDKql2EU-dVXLOfjnQ6lcwkVo5x819XZ4niUNQYj3PntCRUNjXO1ItaoD5hzspKoK3gsieSEhIx9dN_sx9Lp2o7rAOOD2zh_q1H-9Cy_xFa8kx28Gs0crVgnvmjax8QTb9fdzoUt4cybYZWHC3z0SsB9BnpBJRKIvjqxJ8PciATbT56wNJjMZk9iQPZJU6I4KaZaBzta01R_dEJMfpA8crSsRJpNa"
+                            alt="Barra propia y selección de cervezas heladas de El Sabrosito Marino"
+                            class="w-full aspect-[4/3] object-cover rounded-md shadow-sm"
+                            data-stitch-original-src="61183a00474c7a0b===../../images/bar_cervezas.jpg">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Chicha Morada / Maracuyá</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Vaso (S/ 8) · Jarra 1 L (S/ 20). Preparación natural
+                                del día.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 8 / 20</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Limonada Clásica / Frozen</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Vaso (S/ 8) · Jarra 1 L (S/ 20). Refrescante para el
+                                mediodía.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 8 / 20</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Cervezas Nacionales Heladas</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Pilsen Callao, Cristal o Cusqueña (personal o botella
+                                620 ml).</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 10 – 15</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
+                        data-favorite="true">
+                        <div class="flex flex-col gap-1.5">
+                            <div class="flex flex-wrap items-center gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface"
+                                    data-design-text-token="title-md">Michelada al Estilo Sabrosito</h3>
+                                <span
+                                    class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-md"
+                                    data-design-text-token="label-md">Favorito</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Cerveza helada con limón fresco, sal y toque de ají
+                                norteño.</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 18</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Pisco Sour / Chilcano de Pisco</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Clásico de nuestra barra propia, preparado al momento.
+                            </p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 22</span>
+                    </article>
+
+                    <article
+                        class="dish-item p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex gap-gutter-md flex-col sm:flex-row sm:justify-between sm:items-start"
+                        data-favorite="false">
+                        <div class="flex flex-col gap-1.5">
+                            <h3 class="font-title text-title-md text-light-on-surface"
+                                data-design-text-token="title-md">Gaseosas y Agua Mineral</h3>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Inca Kola, Coca-Cola y agua con o sin gas (personal o
+                                1.5 L).</p>
+                        </div>
+                        <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0"
+                            data-design-text-token="mono-md">S/ 6 – 14</span>
+                    </article>
+                </div>
+            </section>
+
             <!-- Bottom Order / Reserve CTA Banner -->
             <section
-                class="bg-light-primary text-light-on-primary rounded-xl p-gutter-xl shadow-md flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
+                class="bg-light-primary text-light-on-primary rounded-xl p-gutter-lg sm:p-gutter-xl shadow-md flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
                 <div class="flex flex-col gap-gutter-xs max-w-2xl">
                     <h2 class="font-headline text-headline-lg text-light-on-primary"
                         data-design-text-token="headline-lg">
@@ -1168,23 +1343,24 @@
                     </p>
                 </div>
 
-                <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+                <div class="flex flex-wrap items-center gap-gutter-md w-full lg:w-auto shrink-0">
                     <!-- COMPONENT: button-with-icon -->
                     <a href="https://wa.me/51932689212" target="_blank" rel="noopener noreferrer"
                         data-component-id="button-with-icon" data-component-type="button"
                         data-component-variant="with-icon"
-                        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-secondary text-light-on-secondary shadow-sm hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
-                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
-                        <span class="font-label text-label-lg" data-design-text-token="label-lg">Pedir por WhatsApp (932
-                            689 212)</span>
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-3 sm:px-gutter-lg py-3 rounded-md bg-light-secondary text-light-on-secondary shadow-sm hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                        <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">chat</span>
+                        <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Pedir
+                            por WhatsApp (932 689 212)</span>
                     </a>
 
                     <!-- COMPONENT: button-secondary -->
                     <a href="../el-sabrosito-marino/ElSabrositoMarino.html#reservar"
                         data-component-id="button-secondary" data-component-type="button"
                         data-component-variant="secondary"
-                        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-surface transition-colors duration-state-change ease-state-change">
-                        <span class="font-label text-label-lg" data-design-text-token="label-lg">Reservar mesa</span>
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-surface transition-colors duration-state-change ease-state-change">
+                        <span class="font-label text-label-lg whitespace-nowrap"
+                            data-design-text-token="label-lg">Reservar mesa</span>
                     </a>
                 </div>
             </section>
@@ -1274,6 +1450,27 @@
                         favToggle.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
                     }
                     applyFilters();
+                });
+            }
+
+            const menuToggle = document.getElementById('mobile-menu-toggle');
+            const menuDrawer = document.getElementById('mobile-menu-drawer');
+            if (menuToggle && menuDrawer) {
+                menuToggle.addEventListener('click', () => {
+                    const isOpen = !menuDrawer.hasAttribute('hidden');
+                    if (isOpen) {
+                        menuDrawer.setAttribute('hidden', '');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                    } else {
+                        menuDrawer.removeAttribute('hidden');
+                        menuToggle.setAttribute('aria-expanded', 'true');
+                    }
+                });
+                menuDrawer.querySelectorAll('.mobile-nav-link').forEach((link) => {
+                    link.addEventListener('click', () => {
+                        menuDrawer.setAttribute('hidden', '');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                    });
                 });
             }
         })();
